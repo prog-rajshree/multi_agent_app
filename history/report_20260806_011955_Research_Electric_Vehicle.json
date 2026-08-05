@@ -1,0 +1,9 @@
+{
+    "timestamp": "2026-08-06 01:19:55",
+    "topic": "Research Electric Vehicles in India",
+    "quality_score": 5,
+    "critic_feedback": "Evaluation error: Error calling model 'gemini-1.5-flash' (INVALID_ARGUMENT): 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+    "summary": "",
+    "final_report": "",
+    "research_data": ""
+}
